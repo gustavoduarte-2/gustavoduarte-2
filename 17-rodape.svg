@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="108" viewBox="0 0 1000 108" role="img" aria-label="Código é a ponte entre ideias e realidade.">
+<title>Código é a ponte entre ideias e realidade.</title><style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;fill:#dcfff6}.m{fill:#6fb3a3}.a{fill:#3ee6c1}
+.blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.flow{animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-1000}}
+.spin{animation:spin 5s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.6}}.ty{animation:ty 9s steps(42) infinite}@keyframes ty{0%{transform:translateX(0)}35%,92%{transform:translateX(512px)}100%{transform:translateX(0)}}</style>
+<rect width="1000" height="108" fill="#050d0c"/>
+<rect x="8" y="8" width="984" height="92" rx="14" fill="none" stroke="#1d5c52" stroke-width="1.5"/><rect x="8" y="8" width="984" height="92" rx="14" fill="none" stroke="#3ee6c1" stroke-width="2" pathLength="1000" stroke-dasharray="110 390" class="flow" stroke-linecap="round"/>
+<clipPath id="q"><rect x="242.0" y="34" width="528" height="40"/></clipPath><text x="248.0" y="62" font-size="20" class="" textLength="504" lengthAdjust="spacingAndGlyphs" font-weight="700">Código é a ponte entre ideias e realidade.</text><g clip-path="url(#q)"><g class="ty" style="transform:translateX(512px)"><rect x="246.0" y="38" width="520" height="34" fill="#050d0c"/><rect x="248.0" y="43" width="10" height="23" fill="#3ee6c1" class="blink"/></g></g>
+</svg>

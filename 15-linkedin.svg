@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="100" viewBox="0 0 500 100" role="img" aria-label="Abrir o LinkedIn de Gustavo Duarte">
+<title>Abrir o LinkedIn de Gustavo Duarte</title><style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;fill:#dcfff6}.m{fill:#6fb3a3}.a{fill:#3ee6c1}
+.blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.flow{animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-1000}}
+.spin{animation:spin 5s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.6}}.sh{animation:sh 3s ease-in-out infinite}@keyframes sh{60%,100%{transform:translateX(640px)}}</style>
+<rect width="500" height="100" fill="#050d0c"/>
+
+<defs><clipPath id="k"><rect x="18" y="14" width="464" height="72" rx="12"/></clipPath></defs><rect x="18" y="14" width="464" height="72" rx="12" fill="#0b1a18" stroke="#3ee6c1" stroke-width="1.5"/><g clip-path="url(#k)"><path d="M-90 100 L-50 0 L-10 0 L-50 100 Z" fill="#3ee6c1" opacity=".18" class="sh"/></g><text x="250" y="47" font-size="21" class="" text-anchor="middle" font-weight="700">LinkedIn →</text><text x="250" y="71" font-size="13" class="a" text-anchor="middle">vamos conversar</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="333" height="166" viewBox="0 0 333 166" role="img" aria-label="Fund. de Python: Exercícios e algoritmos do 1º semestre. Abrir repositório.">
+<title>Fund. de Python: Exercícios e algoritmos do 1º semestre. Abrir repositório.</title><style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace;fill:#dcfff6}.m{fill:#6fb3a3}.a{fill:#3ee6c1}
+.blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.flow{animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-1000}}
+.spin{animation:spin 5s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.6}}</style>
+<rect width="333" height="166" fill="#050d0c"/>
+<rect x="8" y="8" width="317" height="150" rx="14" fill="none" stroke="#1d5c52" stroke-width="1.5"/><rect x="8" y="8" width="317" height="150" rx="14" fill="none" stroke="#3ee6c1" stroke-width="2" pathLength="1000" stroke-dasharray="110 390" class="flow" stroke-linecap="round"/>
+<text x="28" y="48" font-size="21" class="" font-weight="700">Fund. de Python</text><text x="28" y="82" font-size="14" class="m" >Exercícios e algoritmos</text><text x="28" y="102" font-size="14" class="m" >do 1º semestre</text><circle cx="34" cy="134" r="6" fill="#4b8bbe" class="pulse"/><text x="48" y="139" font-size="13" class="" >Python</text><text x="305" y="139" font-size="14" class="a" text-anchor="end">abrir →</text>
+</svg>
